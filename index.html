@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terazi: HMGS Soru ve Deneme</title>
+<meta name="description" content="HMGS için gerçek sınav dağılımında deneme, kanun maddesiyle açıklamalı soru bankası. Sorular tekrar etmez. Reklamsız, abonelik yok.">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 108 108' xmlns='http://www.w3.org/2000/svg'><rect width='108' height='108' rx='24' fill='%237A1F2B'/><rect x='51.5' y='27' width='5' height='55' rx='2.5' fill='%23F2C14E'/><circle cx='54' cy='25' r='5' fill='%23F2C14E'/><rect x='22' y='33' width='64' height='5' rx='2.5' fill='%23F2C14E'/><rect x='29' y='36' width='2.5' height='22' rx='1.2' fill='%23FCE7B0'/><rect x='76.5' y='36' width='2.5' height='22' rx='1.2' fill='%23FCE7B0'/><rect x='17' y='56' width='26.5' height='7' rx='3.5' fill='%23F2C14E'/><rect x='64.5' y='56' width='26.5' height='7' rx='3.5' fill='%23F2C14E'/><rect x='38' y='80' width='32' height='7' rx='3' fill='%23F2C14E'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1220);--ink:light-dark(#111827,#e6eaf2);--soft:light-dark(#4b5563,#a3acbd);--rule:light-dark(#e2e6ee,#252d40);--blue:light-dark(#1f4e8c,#93b4e6);--bluebg:light-dark(#e8eef8,#111c33);--amber:light-dark(#b45309,#fbbf24);--no:light-dark(#c2410c,#fb8a5c);--panel:light-dark(#f6f8fb,#121a2c)}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+.read{max-width:68ch}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--blue);text-decoration:none}
+.brand svg{width:30px;height:30px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav a,a{color:var(--blue)}nav a{text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;letter-spacing:-.02em;margin:18px 0 12px}
+.lead{font-size:19px;color:var(--soft);margin:0;max-width:60ch}
+.lead b{color:var(--ink)}
+.date{font-size:14px;color:var(--soft);margin-top:14px}
+h2{font-size:22px;letter-spacing:-.01em;line-height:1.25;margin:44px 0 10px}
+h3{font-size:17px;margin:26px 0 6px}
+p{margin:0 0 14px}
+ul{padding-left:20px;margin:0 0 14px}
+li{margin-bottom:6px}
+.scroll{overflow-x:auto;margin:6px 0 16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--soft)}
+td:first-child{font-weight:600}
+.note{background:var(--panel);border-left:3px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:8px 0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:30px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:18px}
+.card b{display:block;margin-bottom:4px}
+.card span{color:var(--soft);font-size:15px}
+.pill{display:inline-block;background:var(--bluebg);color:var(--blue);font-size:14px;font-weight:500;padding:6px 11px;border-radius:999px;margin:0 6px 8px 0}
+details{border-bottom:1px solid var(--rule);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+details p,details ul{margin-top:10px}
+footer{border-top:1px solid var(--rule);color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="top"><a class="brand" href="./">
+      <svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="24" fill="#7A1F2B"/><rect x="51.5" y="27" width="5" height="55" rx="2.5" fill="#F2C14E"/><circle cx="54" cy="25" r="5" fill="#F2C14E"/><rect x="22" y="33" width="64" height="5" rx="2.5" fill="#F2C14E"/><rect x="29" y="36" width="2.5" height="22" rx="1.2" fill="#FCE7B0"/><rect x="76.5" y="36" width="2.5" height="22" rx="1.2" fill="#FCE7B0"/><rect x="17" y="56" width="26.5" height="7" rx="3.5" fill="#F2C14E"/><rect x="64.5" y="56" width="26.5" height="7" rx="3.5" fill="#F2C14E"/><rect x="38" y="80" width="32" height="7" rx="3" fill="#F2C14E"/></svg>
+      Terazi
+    </a><nav><a href="./">Uygulama</a><a href="./gizlilik/">Gizlilik politikası</a><a href="./destek/">Destek</a></nav></div>
+    <h1>HMGS'ye cebinden hazırlan</h1>
+    <p class="lead"><b>120 soru, 155 dakika, 70 baraj:</b> HMGS alan dağılımında deneme sınavları ve her sorunun kanun maddesiyle açıklandığı alan alan çalışma. Hesap yok, reklam yok, internet gerekmez.</p>
+  </div>
+</header>
+<main class="band" style="padding-top:0">
+  <div class="wrap read">
+    <p><a href="https://play.google.com/store/apps/details?id=com.terazihmgs.app"><b>Google Play'den indir</b></a> · Reklamsız · Abonelik yok · İnternet gerekmez</p>
+    <div class="cards">
+      <div class="card"><b>HMGS dağılımıyla tam deneme</b><span>120 soru, 155 dakika, 70 baraj. 20 alan, ÖSYM kılavuzundaki oranlarla.</span></div>
+      <div class="card"><b>Soru tekrar etmez</b><span>Her denemede ve çalışmada daha önce görmediğin sorular gelir; bankadaki sorular bitmeden aynı soruyla karşılaşmazsın.</span></div>
+      <div class="card"><b>Kanun maddesiyle açıklama</b><span>Her cevaptan sonra neden doğru olduğu ve dayandığı kanun maddesi gösterilir.</span></div>
+      <div class="card"><b>Alan alan karne</b><span>Deneme sonunda hangi alanda zayıf olduğunu ve barajın neresinde olduğunu görürsün.</span></div>
+    </div>
+    <h2>HMGS (ÖSYM 2026 kılavuzu)</h2>
+    <ul>
+      <li>120 soru, 155 dakika, beş seçenek. Yanlışlar doğruları götürmez; 100 üzerinden en az 70 puan alan başarılı sayılır.</li>
+      <li>En ağırlıklı alanlar: Medeni Hukuk %12,5; Borçlar, Ticaret ve Hukuk Yargılama Usulü %10; Ceza %7,5.</li>
+    </ul>
+    <h2>Sorular nereden geliyor?</h2>
+    <p>Terazi'deki sorular ÖSYM sınav soruları değildir. Tüm sorular HMGS'nin alan dağılımı ve soru tarzı esas alınarak, mevzuat.gov.tr'deki güncel kanun metinlerine (Anayasa, TMK, TBK, TTK, HMK, İİK, TCK, CMK, İş Kanunu, VUK, Avukatlık Kanunu, MÖHUK ve diğerleri) dayanarak özgün olarak hazırlanmış ve ayrıca madde madde kontrol edilmiştir. ÖSYM'nin yayımladığı soru kitapçıklarına <a href="https://www.osym.gov.tr/">ÖSYM'nin internet sitesinden</a> ulaşabilirsiniz.</p>
+    <div class="note">Terazi bağımsız bir çalışma uygulamasıdır; ÖSYM, Adalet Bakanlığı veya herhangi bir kamu kurumu ile bağlantısı yoktur.</div>
+    <h2>Fiyat</h2>
+    <p>Ücretsiz sürümde 1 mini deneme (40 soru) ve günde 10 çalışma sorusu açıktır. Pro, tek seferlik ödemeyle sınırsız tam ve mini denemeyi, tüm soru bankasını, Yanlışlarım ve Sonuçlarım ekranlarını açar. Abonelik ve reklam yoktur.</p>
+  </div>
+</main>
+<footer class="band">
+  <div class="wrap">Terazi: HMGS Soru ve Deneme · Geliştirici: İbrahim Emre Polat · <a href="mailto:info@e-polat.dev">info@e-polat.dev</a> · Son güncelleme 30 Aralık 2026</div>
+</footer>
+</body>
+</html>
